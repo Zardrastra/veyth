@@ -75,6 +75,14 @@
       "title": "Bill Split & Tip Calculator",
       "description": "Split a bill evenly or by what everyone ordered — tip, tax and shared dishes included, down to the exact cent. Share one link with the whole table.",
       "keywords": "split the bill calculator tip calculator restaurant bill splitter who owes what split check"
+    },
+    {
+      "slug": "qr",
+      "glyph": "QR",
+      "nav": "QR Code",
+      "title": "QR Code Generator",
+      "description": "Generate static QR codes for URLs, Wi-Fi, contacts and SEPA payments — download crisp SVG or PNG. Never expires, no tracking redirects, 100% local.",
+      "keywords": "qr code generator free static wifi qr code sepa epc qr svg png no expiry"
     }
   ],
   "pages": [

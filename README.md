@@ -14,6 +14,7 @@ Fast, private tools for developers and makers. Everything runs in your browser: 
 | `/image` | Image Resizer & Converter | Resize, compress and convert JPG/PNG/WebP/AVIF in bulk or to a max file size; strips EXIF/GPS, zip download |
 | `/color` | Color Picker from Image | Sample a color from a photo with a zoom dropper (1 px to 9×9 average), refine it in a honeycomb of nearby shades, copy HEX/RGB/HSL/HSB/OKLCH/CMYK |
 | `/split` | Bill Split & Tip Calculator | Split evenly or by item (shared dishes, unitemised leftovers, tax and tip in proportion), exact to the cent, with who-owes-whom |
+| `/qr` | QR Code Generator | Static, never-expiring QR codes for URLs, Wi-Fi, vCard contacts and SEPA/EPC payments — crisp SVG & PNG export |
 
 Also on the site:
 

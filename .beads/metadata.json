@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "veyth",
+  "project_id": "a037cf23-f4e2-443a-a295-8cf80756ea36"
+}
